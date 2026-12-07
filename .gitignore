@@ -1,0 +1,31 @@
+# Secrets (API key kokhono GitHub e jawa jabe na)
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+.next/
+*.tsbuildinfo
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.pytest_cache/
+
+# Uploaded files ar runtime data
+uploads/
+*.log
+
+# Evaluation output
+evaluation/report.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
