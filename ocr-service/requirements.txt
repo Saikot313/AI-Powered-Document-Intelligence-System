@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+pymupdf
+pytesseract
+pillow>=10.1
+pandas
+openpyxl
+xlrd
+sentence-transformers
+pytest
+requests

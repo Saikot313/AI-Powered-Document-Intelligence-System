@@ -1,0 +1,322 @@
+{
+  "X51007846360.jpg": {
+    "invoices": [
+      {
+        "invoice_number": "0000000102000120921",
+        "invoice_date": "2018-06-09",
+        "supplier_name": "IKANO HANDEL SDN BHD",
+        "customer_name": null,
+        "subtotal": 46.2,
+        "tax": 0.0,
+        "total": 46.2,
+        "currency": "MYR",
+        "line_items": [
+          {
+            "description": "1/2 Spri",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 14.0
+          },
+          {
+            "description": "Soft Bun",
+            "quantity": 2,
+            "unit_price": 0.9,
+            "amount": 1.8
+          },
+          {
+            "description": "Mushroom",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 3.9
+          },
+          {
+            "description": "Add-On C",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 4.2
+          },
+          {
+            "description": "Chicken",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 4.2
+          },
+          {
+            "description": "15 Meatb",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 14.1
+          },
+          {
+            "description": "Minidish",
+            "quantity": null,
+            "unit_price": null,
+            "amount": 0.4
+          },
+          {
+            "description": "Soft Drink",
+            "quantity": 2,
+            "unit_price": 1.8,
+            "amount": 3.6
+          }
+        ]
+      }
+    ]
+  },
+  "X51007846361.jpg": {
+    "invoices": [
+      {
+        "invoice_number": "REC-003763",
+        "invoice_date": "2018-06-11",
+        "supplier_name": "118 MJ MOOKATA HOUSE",
+        "customer_name": null,
+        "subtotal": null,
+        "tax": null,
+        "total": 102.4,
+        "currency": "MYR",
+        "line_items": [
+          {
+            "description": "Set B - Soup",
+            "quantity": 1,
+            "unit_price": 48.0,
+            "amount": 48.0
+          },
+          {
+            "description": "Herbal Chicken",
+            "quantity": 1,
+            "unit_price": 5.0,
+            "amount": 5.0
+          },
+          {
+            "description": "Salted Egg Dumplings",
+            "quantity": 1,
+            "unit_price": 5.0,
+            "amount": 5.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 5.0,
+            "amount": 5.0
+          },
+          {
+            "description": "Thai Coffee",
+            "quantity": 1,
+            "unit_price": 4.9,
+            "amount": 4.9
+          },
+          {
+            "description": "BEER (C)",
+            "quantity": 2,
+            "unit_price": 16.0,
+            "amount": 32.0
+          },
+          {
+            "description": "Luo Han Guo",
+            "quantity": 1,
+            "unit_price": 2.5,
+            "amount": 2.5
+          }
+        ]
+      }
+    ]
+  },
+  "X51007846366.jpg": {
+    "invoices": [
+      {
+        "invoice_number": "2018061210100070265",
+        "invoice_date": "2018-06-12",
+        "supplier_name": "AEON CO. (M) BHD",
+        "customer_name": null,
+        "subtotal": 38.6,
+        "tax": 0.0,
+        "total": 38.6,
+        "currency": "MYR",
+        "line_items": [
+          {
+            "description": "PREMIER 4X200S",
+            "quantity": 1,
+            "unit_price": 14.85,
+            "amount": 10.99
+          },
+          {
+            "description": "APACHE BLACK &",
+            "quantity": 1,
+            "unit_price": 13.86,
+            "amount": 13.86
+          },
+          {
+            "description": "SUPER ESSENSO M",
+            "quantity": 1,
+            "unit_price": 15.0,
+            "amount": 13.75
+          }
+        ]
+      }
+    ]
+  },
+  "X51007846368.jpg": {
+    "invoices": [
+      {
+        "invoice_number": "CS00001615",
+        "invoice_date": "2018-06-13",
+        "supplier_name": "GRANDMA HOMES RESTAURANT",
+        "customer_name": null,
+        "subtotal": 473.3,
+        "tax": 0.0,
+        "total": 473.3,
+        "currency": "MYR",
+        "line_items": [
+          {
+            "description": null,
+            "quantity": 4,
+            "unit_price": 3.5,
+            "amount": 14.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 3.0,
+            "amount": 3.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 3.0,
+            "amount": 3.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 8.0,
+            "amount": 8.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 2.5,
+            "amount": 2.5
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 34.0,
+            "amount": 34.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 35.0,
+            "amount": 35.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 28.0,
+            "amount": 28.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 12.9,
+            "amount": 12.9
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 108.0,
+            "amount": 108.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 85.0,
+            "amount": 85.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 52.0,
+            "amount": 52.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 24.0,
+            "amount": 24.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 2.5,
+            "amount": 2.5
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 12.9,
+            "amount": 12.9
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 4.5,
+            "amount": 4.5
+          },
+          {
+            "description": "T02",
+            "quantity": 2,
+            "unit_price": 17.5,
+            "amount": 35.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 3.0,
+            "amount": 3.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 3.0,
+            "amount": 3.0
+          },
+          {
+            "description": null,
+            "quantity": 1,
+            "unit_price": 3.0,
+            "amount": 3.0
+          }
+        ]
+      }
+    ]
+  },
+  "X51007846370.jpg": {
+    "invoices": [
+      {
+        "invoice_number": "OR18061602170510",
+        "invoice_date": "2018-06-16",
+        "supplier_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+        "customer_name": null,
+        "subtotal": 7.72,
+        "tax": 0.0,
+        "total": 7.7,
+        "currency": "MYR",
+        "line_items": [
+          {
+            "description": "1 Meat + 3 Vege",
+            "quantity": 1,
+            "unit_price": 6.69,
+            "amount": 6.69
+          },
+          {
+            "description": "Vegetable",
+            "quantity": 1,
+            "unit_price": 1.03,
+            "amount": 1.03
+          }
+        ]
+      }
+    ]
+  }
+}

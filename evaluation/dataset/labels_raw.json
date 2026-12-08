@@ -1,0 +1,1744 @@
+[
+  {
+    "file_name": "X51007846360.jpg",
+    "invoice_number": "0000000102000120921",
+    "invoice_date": "2018-06-09",
+    "supplier_name": "IKANO HANDEL SDN BHD",
+    "customer_name": null,
+    "subtotal": 46.2,
+    "tax": 0.0,
+    "total": 46.2,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "1/2 Spri",
+        "quantity": null,
+        "unit_price": null,
+        "amount": 14.0
+      },
+      {
+        "description": "Soft Bun",
+        "quantity": 2,
+        "unit_price": 0.9,
+        "amount": 1.8
+      },
+      {
+        "description": "Mushroom",
+        "quantity": null,
+        "unit_price": null,
+        "amount": 3.9
+      },
+      {
+        "description": "Add-On C",
+        "quantity": null,
+        "unit_price": null,
+        "amount": 4.2
+      },
+      {
+        "description": "Chicken",
+        "quantity": null,
+        "unit_price": null,
+        "amount": 4.2
+      },
+      {
+        "description": "15 Meatb",
+        "quantity": null,
+        "unit_price": null,
+        "amount": 14.1
+      },
+      {
+        "description": "Minidish",
+        "quantity": null,
+        "unit_price": null,
+        "amount": 0.4
+      },
+      {
+        "description": "Soft Drink",
+        "quantity": 2,
+        "unit_price": 1.8,
+        "amount": 3.6
+      }
+    ],
+    "note": "Invoice no taken from 'Slip' field. Subtotal = 'Amt. Excl. GST'. GST 0%."
+  },
+  {
+    "file_name": "X51007846361.jpg",
+    "invoice_number": "REC-003763",
+    "invoice_date": "2018-06-11",
+    "supplier_name": "118 MJ MOOKATA HOUSE",
+    "customer_name": null,
+    "subtotal": null,
+    "tax": null,
+    "total": 102.4,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Set B - Soup",
+        "quantity": 1,
+        "unit_price": 48.0,
+        "amount": 48.0
+      },
+      {
+        "description": "Herbal Chicken",
+        "quantity": 1,
+        "unit_price": 5.0,
+        "amount": 5.0
+      },
+      {
+        "description": "Salted Egg Dumplings",
+        "quantity": 1,
+        "unit_price": 5.0,
+        "amount": 5.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 5.0,
+        "amount": 5.0
+      },
+      {
+        "description": "Thai Coffee",
+        "quantity": 1,
+        "unit_price": 4.9,
+        "amount": 4.9
+      },
+      {
+        "description": "BEER (C)",
+        "quantity": 2,
+        "unit_price": 16.0,
+        "amount": 32.0
+      },
+      {
+        "description": "Luo Han Guo",
+        "quantity": 1,
+        "unit_price": 2.5,
+        "amount": 2.5
+      }
+    ],
+    "note": "One item name is blurred/illegible (null). No subtotal/tax printed."
+  },
+  {
+    "file_name": "X51007846366.jpg",
+    "invoice_number": "2018061210100070265",
+    "invoice_date": "2018-06-12",
+    "supplier_name": "AEON CO. (M) BHD",
+    "customer_name": null,
+    "subtotal": 38.6,
+    "tax": 0.0,
+    "total": 38.6,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "PREMIER 4X200S",
+        "quantity": 1,
+        "unit_price": 14.85,
+        "amount": 10.99
+      },
+      {
+        "description": "APACHE BLACK &",
+        "quantity": 1,
+        "unit_price": 13.86,
+        "amount": 13.86
+      },
+      {
+        "description": "SUPER ESSENSO M",
+        "quantity": 1,
+        "unit_price": 15.0,
+        "amount": 13.75
+      }
+    ],
+    "note": "Item amounts are net of printed item promos (-3.86, -1.25); unit_price is pre-promo price. GST 0%."
+  },
+  {
+    "file_name": "X51007846368.jpg",
+    "invoice_number": "CS00001615",
+    "invoice_date": "2018-06-13",
+    "supplier_name": "GRANDMA HOMES RESTAURANT",
+    "customer_name": null,
+    "subtotal": 473.3,
+    "tax": 0.0,
+    "total": 473.3,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": null,
+        "quantity": 4,
+        "unit_price": 3.5,
+        "amount": 14.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 3.0,
+        "amount": 3.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 3.0,
+        "amount": 3.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 8.0,
+        "amount": 8.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 2.5,
+        "amount": 2.5
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 34.0,
+        "amount": 34.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 35.0,
+        "amount": 35.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 28.0,
+        "amount": 28.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 12.9,
+        "amount": 12.9
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 108.0,
+        "amount": 108.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 85.0,
+        "amount": 85.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 52.0,
+        "amount": 52.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 24.0,
+        "amount": 24.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 2.5,
+        "amount": 2.5
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 12.9,
+        "amount": 12.9
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 4.5,
+        "amount": 4.5
+      },
+      {
+        "description": "T02",
+        "quantity": 2,
+        "unit_price": 17.5,
+        "amount": 35.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 3.0,
+        "amount": 3.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 3.0,
+        "amount": 3.0
+      },
+      {
+        "description": null,
+        "quantity": 1,
+        "unit_price": 3.0,
+        "amount": 3.0
+      }
+    ],
+    "note": "Most item descriptions are blurred in the scan (null). Qty/price/amount verified: items sum to 473.30, qty sum 24."
+  },
+  {
+    "file_name": "X51007846370.jpg",
+    "invoice_number": "OR18061602170510",
+    "invoice_date": "2018-06-16",
+    "supplier_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "customer_name": null,
+    "subtotal": 7.72,
+    "tax": 0.0,
+    "total": 7.7,
+    "currency": "MYR",
+    "rounding": -0.02,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "1 Meat + 3 Vege",
+        "quantity": 1,
+        "unit_price": 6.69,
+        "amount": 6.69
+      },
+      {
+        "description": "Vegetable",
+        "quantity": 1,
+        "unit_price": 1.03,
+        "amount": 1.03
+      }
+    ],
+    "note": "total = 'Nett Total' after rounding; subtotal = 'Total Amount' before rounding. GST 0%."
+  },
+  {
+    "file_name": "X51007846371.jpg",
+    "invoice_number": "OR18061302170319",
+    "invoice_date": "2018-06-13",
+    "supplier_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "customer_name": null,
+    "subtotal": 8.85,
+    "tax": 0.0,
+    "total": 8.85,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "2 Vege",
+        "quantity": 1,
+        "unit_price": 3.11,
+        "amount": 3.11
+      },
+      {
+        "description": "Add Chicken",
+        "quantity": 1,
+        "unit_price": 3.49,
+        "amount": 3.49
+      },
+      {
+        "description": "Imported Veggies",
+        "quantity": 1,
+        "unit_price": 1.5,
+        "amount": 1.5
+      },
+      {
+        "description": "Add Vegetable (X)",
+        "quantity": 1,
+        "unit_price": 0.75,
+        "amount": 0.75
+      }
+    ],
+    "note": "GST 0%. Items sum to 8.85."
+  },
+  {
+    "file_name": "X51007846372.jpg",
+    "invoice_number": "OR18061402170457",
+    "invoice_date": "2018-06-14",
+    "supplier_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "customer_name": null,
+    "subtotal": 10.17,
+    "tax": 0.0,
+    "total": 10.15,
+    "currency": "MYR",
+    "rounding": -0.02,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "3 Vege",
+        "quantity": 1,
+        "unit_price": 4.15,
+        "amount": 4.15
+      },
+      {
+        "description": "Imported Veggies",
+        "quantity": 1,
+        "unit_price": 1.5,
+        "amount": 1.5
+      },
+      {
+        "description": "Seafood (M)",
+        "quantity": 1,
+        "unit_price": 4.52,
+        "amount": 4.52
+      }
+    ],
+    "note": "total = 'Nett Total' after rounding; subtotal = 'Total Amount' before rounding. GST 0%."
+  },
+  {
+    "file_name": "X51007846379.jpg",
+    "invoice_number": "2018060310100050214",
+    "invoice_date": "2018-06-03",
+    "supplier_name": "AEON CO. (M) BHD",
+    "customer_name": null,
+    "subtotal": 79.44,
+    "tax": 0.0,
+    "total": 79.45,
+    "currency": "MYR",
+    "rounding": 0.01,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "I/BERG LETTUCE",
+        "quantity": 1,
+        "unit_price": 3.2,
+        "amount": 3.2
+      },
+      {
+        "description": "DRIED FIGS",
+        "quantity": 1,
+        "unit_price": 17.92,
+        "amount": 17.92
+      },
+      {
+        "description": "US RED GLOBE",
+        "quantity": 1,
+        "unit_price": 10.3,
+        "amount": 10.3
+      },
+      {
+        "description": "LE ORGANIC SOYB",
+        "quantity": 1,
+        "unit_price": 6.5,
+        "amount": 6.5
+      },
+      {
+        "description": "LE ORGANIC SOYB",
+        "quantity": 1,
+        "unit_price": 6.5,
+        "amount": 6.5
+      },
+      {
+        "description": "HOLLAND POTATO",
+        "quantity": 1,
+        "unit_price": 0.6,
+        "amount": 0.6
+      },
+      {
+        "description": "CF TWIN PACK RA",
+        "quantity": 1,
+        "unit_price": 16.5,
+        "amount": 16.5
+      },
+      {
+        "description": "TOPVALU",
+        "quantity": 1,
+        "unit_price": 8.96,
+        "amount": 8.96
+      },
+      {
+        "description": "TOPVALU TOILET",
+        "quantity": 1,
+        "unit_price": 8.96,
+        "amount": 8.96
+      }
+    ],
+    "note": "total = 'Total After Adj Incl GST'; subtotal = 'Sub-total' before rounding. GST 0%. Items sum to 79.44."
+  },
+  {
+    "file_name": "X51007846387.jpg",
+    "invoice_number": "MR-T01105105",
+    "invoice_date": "2018-06-21",
+    "supplier_name": "BOOK TALK (MUTIARA RINI) SDN BHD",
+    "customer_name": null,
+    "subtotal": 9.3,
+    "tax": 0.0,
+    "total": 9.3,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "DC812 XTRA DOCUMENT CASE A4",
+        "quantity": 2,
+        "unit_price": 4.65,
+        "amount": 9.3
+      }
+    ],
+    "note": "Invoice no taken from 'Document No.'. Subtotal = 'Total Inclusive GST 0%'. Rounding 0.00."
+  },
+  {
+    "file_name": "X51007846388.jpg",
+    "invoice_number": "OR18061802170501",
+    "invoice_date": "2018-06-18",
+    "supplier_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "customer_name": null,
+    "subtotal": 8.19,
+    "tax": 0.0,
+    "total": 8.2,
+    "currency": "MYR",
+    "rounding": 0.01,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "1 Meat + 3 Vege",
+        "quantity": 1,
+        "unit_price": 6.69,
+        "amount": 6.69
+      },
+      {
+        "description": "Imported Veggies",
+        "quantity": 1,
+        "unit_price": 1.5,
+        "amount": 1.5
+      }
+    ],
+    "note": "total = 'Nett Total' after rounding; subtotal = 'Total Amount' before rounding. GST 0%."
+  },
+  {
+    "file_name": "X51007846393.jpg",
+    "invoice_number": "SP-null-18/06/20-1022050",
+    "invoice_date": "2018-06-20",
+    "supplier_name": "MOONLIGHT CAKE HOUSE SDN BHD",
+    "customer_name": null,
+    "subtotal": 14.18,
+    "tax": 0.0,
+    "total": 14.2,
+    "currency": "MYR",
+    "rounding": 0.02,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "T-Butter slice Cheese",
+        "quantity": 1,
+        "unit_price": 4.15,
+        "amount": 3.74
+      },
+      {
+        "description": "T-Green Tea Mochi",
+        "quantity": 1,
+        "unit_price": 3.3,
+        "amount": 2.97
+      },
+      {
+        "description": "T-Honey Walnut",
+        "quantity": 1,
+        "unit_price": 3.7,
+        "amount": 3.33
+      },
+      {
+        "description": "T-Saha Bread",
+        "quantity": 1,
+        "unit_price": 4.6,
+        "amount": 4.14
+      }
+    ],
+    "note": "Item amounts are net of per-item discounts (-0.41,-0.33,-0.37,-0.46); unit_price is pre-discount. Subtotal = 'Total (Incl GST, 0%)'; total = 'Grand Total' after +0.02 rounding."
+  },
+  {
+    "file_name": "X51007846395.jpg",
+    "invoice_number": "003090200024723",
+    "invoice_date": "2018-06-24",
+    "supplier_name": "Gerbang Alaf Restaurants Sdn Bhd",
+    "customer_name": null,
+    "subtotal": 12.8,
+    "tax": 0.0,
+    "total": 12.8,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "L 9Nuggets",
+        "quantity": 1,
+        "unit_price": 12.8,
+        "amount": 12.8
+      }
+    ],
+    "note": "Invoice no from 'INV#'. Single combo line priced 12.80 (components: 9Nuggets, Barbecue Sauce, Sweet and Sour Sauce, L Sprite, L Fries are not priced separately). Subtotal = 'Eat-In Total (incl GST)'; tax = 'TOTAL INCLUDES 0% GST'."
+  },
+  {
+    "file_name": "X51007846396.jpg",
+    "invoice_number": "003091100006465",
+    "invoice_date": "2018-06-24",
+    "supplier_name": "Gerbang Alaf Restaurants Sdn Bhd",
+    "customer_name": null,
+    "subtotal": 7.35,
+    "tax": 0.0,
+    "total": 7.35,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "M Hot Choc",
+        "quantity": 1,
+        "unit_price": 7.35,
+        "amount": 7.35
+      }
+    ],
+    "note": "Invoice no from 'INV#'. Subtotal = 'Eat-In Total (incl GST)'; tax = 'TOTAL INCLUDES 0% GST'."
+  },
+  {
+    "file_name": "X51007846397.jpg",
+    "invoice_number": "OR18062102160440",
+    "invoice_date": "2018-06-21",
+    "supplier_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "customer_name": null,
+    "subtotal": 7.72,
+    "tax": 0.0,
+    "total": 7.7,
+    "currency": "MYR",
+    "rounding": -0.02,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "1 Meat + 3 Vege",
+        "quantity": 1,
+        "unit_price": 6.69,
+        "amount": 6.69
+      },
+      {
+        "description": "Vegetable",
+        "quantity": 1,
+        "unit_price": 1.03,
+        "amount": 1.03
+      }
+    ],
+    "note": "total = 'Nett Total' after rounding; subtotal = 'Total Amount' before rounding. GST 0%."
+  },
+  {
+    "file_name": "X51007846398.jpg",
+    "invoice_number": "OR18062202170372",
+    "invoice_date": "2018-06-22",
+    "supplier_name": "UNIHAKKA INTERNATIONAL SDN BHD",
+    "customer_name": null,
+    "subtotal": 8.48,
+    "tax": 0.0,
+    "total": 8.5,
+    "currency": "MYR",
+    "rounding": 0.02,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Imported Veggies",
+        "quantity": 1,
+        "unit_price": 1.5,
+        "amount": 1.5
+      },
+      {
+        "description": "3 Vege",
+        "quantity": 1,
+        "unit_price": 4.15,
+        "amount": 4.15
+      },
+      {
+        "description": "Meat Dish",
+        "quantity": 1,
+        "unit_price": 2.83,
+        "amount": 2.83
+      }
+    ],
+    "note": "total = 'Nett Total' after +0.02 rounding; subtotal = 'Total Amount' before rounding. GST 0%."
+  },
+  {
+    "file_name": "X51007846400.jpg",
+    "invoice_number": "00032375",
+    "invoice_date": "2018-06-19",
+    "supplier_name": "NAM SAN SEOUL KOREAN BBQ",
+    "customer_name": null,
+    "subtotal": 139.0,
+    "tax": null,
+    "total": 152.9,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": 13.9,
+    "line_items": [
+      {
+        "description": "M(Budae Jjigae)",
+        "quantity": 1,
+        "unit_price": 70.0,
+        "amount": 70.0
+      },
+      {
+        "description": "(Kimbab)",
+        "quantity": 1,
+        "unit_price": 16.0,
+        "amount": 16.0
+      },
+      {
+        "description": "(Seafood Pancake)",
+        "quantity": 1,
+        "unit_price": 25.0,
+        "amount": 25.0
+      },
+      {
+        "description": "(PorkCutlet)",
+        "quantity": 1,
+        "unit_price": 20.0,
+        "amount": 20.0
+      },
+      {
+        "description": "(SteamedRice)",
+        "quantity": 2,
+        "unit_price": 4.0,
+        "amount": 8.0
+      }
+    ],
+    "note": "Invoice no from 'Ref No.'. Legal entity printed: KOREAN DINE SDN BHD (1077469-V); brand name used as supplier. No tax printed (null); total = subtotal 139.00 + 10% service charge 13.90. Part of the first item name is blurred."
+  },
+  {
+    "file_name": "X51007846403.jpg",
+    "invoice_number": "KSL001/26988",
+    "invoice_date": "2018-06-02",
+    "supplier_name": "Royaltea",
+    "customer_name": null,
+    "subtotal": 13.1,
+    "tax": 0.0,
+    "total": 13.1,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Cheese Matcha (Cold)",
+        "quantity": 1,
+        "unit_price": 13.1,
+        "amount": 13.1
+      }
+    ],
+    "note": "Supplier printed as '**Royaltea**' (KSL City outlet, reg. 1237365-V). Tax from 'Tax Summary' (GST 0%)."
+  },
+  {
+    "file_name": "X51007846410.jpg",
+    "invoice_number": "CS10031697",
+    "invoice_date": "2018-06-10",
+    "supplier_name": "IDEAL MENU GROUP SDN BHD",
+    "customer_name": null,
+    "subtotal": 12.0,
+    "tax": 0.0,
+    "total": 12.0,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "A1 LO BAK RICE - SET",
+        "quantity": 1,
+        "unit_price": 12.0,
+        "amount": 12.0
+      },
+      {
+        "description": "BUBBLE GREEN TEA",
+        "quantity": 1,
+        "unit_price": 0.0,
+        "amount": 0.0
+      }
+    ],
+    "note": "Invoice no from 'Receipt #'. Subtotal = 'Total Sales (Excluding GST)'. Service charge 0.00, rounding 0.00."
+  },
+  {
+    "file_name": "X51007846412.jpg",
+    "invoice_number": "B063895",
+    "invoice_date": "2018-06-17",
+    "supplier_name": "LAVENDER CONFECTIONERY & BAKERY S/B",
+    "customer_name": null,
+    "subtotal": 26.5,
+    "tax": 0.0,
+    "total": 26.5,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "HONEY SOFT TOAST",
+        "quantity": 1,
+        "unit_price": 3.3,
+        "amount": 3.3
+      },
+      {
+        "description": "XIAO GE GE",
+        "quantity": 2,
+        "unit_price": 2.7,
+        "amount": 5.4
+      },
+      {
+        "description": "PARMESAN CHEDDAR CHEES",
+        "quantity": 1,
+        "unit_price": 4.15,
+        "amount": 4.15
+      },
+      {
+        "description": "TOFFEE DANISH",
+        "quantity": 1,
+        "unit_price": 5.45,
+        "amount": 5.45
+      },
+      {
+        "description": "EGG TART",
+        "quantity": 2,
+        "unit_price": 2.55,
+        "amount": 5.1
+      },
+      {
+        "description": "OTAK CHEESE BUN",
+        "quantity": 1,
+        "unit_price": 3.1,
+        "amount": 3.1
+      }
+    ],
+    "note": "Invoice no is the code beside the date (B063895); low-print quality, verify. Subtotal = GST-summary amount; unit prices derived as amount/qty. Items sum to 26.50."
+  },
+  {
+    "file_name": "X51007846451.jpg",
+    "invoice_number": "POS/53796",
+    "invoice_date": "2018-06-23",
+    "supplier_name": "PASIR EMAS HARDWARE SDN BHD",
+    "customer_name": null,
+    "subtotal": 36.0,
+    "tax": 0.0,
+    "total": 36.0,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "PLUG TOP 13A(BIASA-MK)",
+        "quantity": 3,
+        "unit_price": 8.0,
+        "amount": 24.0
+      },
+      {
+        "description": "UMS 13A PLUG(SINGLE)",
+        "quantity": 3,
+        "unit_price": 4.0,
+        "amount": 12.0
+      }
+    ],
+    "note": "Invoice no from 'Bill No'. Subtotal = 'Gross Amt'. GST printed as 0.00 (SR0)."
+  },
+  {
+    "file_name": "X51008030560.jpg",
+    "invoice_number": "CS00119810",
+    "invoice_date": "2018-04-03",
+    "supplier_name": "RESTORAN DE COFFEE O",
+    "customer_name": null,
+    "subtotal": 10.94,
+    "tax": 0.66,
+    "total": 11.6,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "COFFEE O (T.AWAY)",
+        "quantity": 1,
+        "unit_price": 2.3,
+        "amount": 2.3
+      },
+      {
+        "description": "TEA (T.AWAY)",
+        "quantity": 1,
+        "unit_price": 2.4,
+        "amount": 2.4
+      },
+      {
+        "description": "COFFEE (T.AWAY)",
+        "quantity": 2,
+        "unit_price": 2.4,
+        "amount": 4.8
+      },
+      {
+        "description": "SOYA BEAN (T.AWAY)",
+        "quantity": 1,
+        "unit_price": 2.1,
+        "amount": 2.1
+      }
+    ],
+    "note": "GST 6%. Item prices are GST-inclusive (items sum to total 11.60); subtotal 10.94 is 'Excluded GST Sub Total'."
+  },
+  {
+    "file_name": "X51008030561.jpg",
+    "invoice_number": "1085118",
+    "invoice_date": "2018-04-09",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 16.61,
+    "tax": 0.99,
+    "total": 17.6,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Cham (B)",
+        "quantity": 1,
+        "unit_price": 2.2,
+        "amount": 2.2
+      },
+      {
+        "description": "Roti (Bun)",
+        "quantity": 2,
+        "unit_price": 1.6,
+        "amount": 3.2
+      },
+      {
+        "description": "Chesterfield (Red)",
+        "quantity": 1,
+        "unit_price": 12.0,
+        "amount": 12.0
+      },
+      {
+        "description": "Take Away",
+        "quantity": 1,
+        "unit_price": 0.2,
+        "amount": 0.2
+      }
+    ],
+    "note": "GST 6%. Item prices GST-inclusive (sum 17.60); subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008030563.jpg",
+    "invoice_number": "1075214",
+    "invoice_date": "2018-04-02",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 5.66,
+    "tax": 0.34,
+    "total": 6.0,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Milo (B)",
+        "quantity": 2,
+        "unit_price": 2.8,
+        "amount": 5.6
+      },
+      {
+        "description": "Take Away",
+        "quantity": 2,
+        "unit_price": 0.2,
+        "amount": 0.4
+      }
+    ],
+    "note": "GST 6%. Item prices GST-inclusive (sum 6.00); subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008030565.jpg",
+    "invoice_number": "1076565",
+    "invoice_date": "2018-04-04",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 7.37,
+    "tax": 0.43,
+    "total": 7.8,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Teh (B)",
+        "quantity": 1,
+        "unit_price": 2.2,
+        "amount": 2.2
+      },
+      {
+        "description": "Cham (B)",
+        "quantity": 1,
+        "unit_price": 2.2,
+        "amount": 2.2
+      },
+      {
+        "description": "Milo (B)",
+        "quantity": 1,
+        "unit_price": 2.8,
+        "amount": 2.8
+      },
+      {
+        "description": "Take Away",
+        "quantity": 3,
+        "unit_price": 0.2,
+        "amount": 0.6
+      }
+    ],
+    "note": "GST 6%. Item prices GST-inclusive (sum 7.80); subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008030566.jpg",
+    "invoice_number": "1085405",
+    "invoice_date": "2018-04-09",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 8.11,
+    "tax": 0.49,
+    "total": 8.6,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Teh (B)",
+        "quantity": 1,
+        "unit_price": 2.2,
+        "amount": 2.2
+      },
+      {
+        "description": "Cham (B)",
+        "quantity": 1,
+        "unit_price": 2.2,
+        "amount": 2.2
+      },
+      {
+        "description": "Herbal Tea",
+        "quantity": 2,
+        "unit_price": 1.7,
+        "amount": 3.4
+      },
+      {
+        "description": "Take Away",
+        "quantity": 4,
+        "unit_price": 0.2,
+        "amount": 0.8
+      }
+    ],
+    "note": "GST 6%. Item prices GST-inclusive (sum 8.60); subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008042777.jpg",
+    "invoice_number": "1159923",
+    "invoice_date": "2018-05-26",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 4.54,
+    "tax": 0.26,
+    "total": 4.8,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Teh (B)",
+        "quantity": 2,
+        "unit_price": 2.2,
+        "amount": 4.4
+      },
+      {
+        "description": "Take Away",
+        "quantity": 2,
+        "unit_price": 0.2,
+        "amount": 0.4
+      }
+    ],
+    "note": "GST 6%. Item prices GST-inclusive (sum 4.80); subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008042778.jpg",
+    "invoice_number": "1126479",
+    "invoice_date": "2018-05-05",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 18.31,
+    "tax": 1.09,
+    "total": 19.4,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Cham (B)",
+        "quantity": 1,
+        "unit_price": 2.2,
+        "amount": 2.2
+      },
+      {
+        "description": "Dunhill",
+        "quantity": 1,
+        "unit_price": 17.0,
+        "amount": 17.0
+      },
+      {
+        "description": "Take Away",
+        "quantity": 1,
+        "unit_price": 0.2,
+        "amount": 0.2
+      }
+    ],
+    "note": "GST 6%. Invoice no last digit and year are faded in the scan (read as 1126479 / 2018); verify. Items sum to 19.40."
+  },
+  {
+    "file_name": "X51008042779.jpg",
+    "invoice_number": "1126679",
+    "invoice_date": "2018-05-05",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 7.18,
+    "tax": 0.42,
+    "total": 7.6,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Teh (B)",
+        "quantity": 2,
+        "unit_price": 2.2,
+        "amount": 4.4
+      },
+      {
+        "description": "Nescafe (B)",
+        "quantity": 1,
+        "unit_price": 2.6,
+        "amount": 2.6
+      },
+      {
+        "description": "Take Away",
+        "quantity": 3,
+        "unit_price": 0.2,
+        "amount": 0.6
+      }
+    ],
+    "note": "GST 6%. Item prices GST-inclusive (sum 7.60); subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008042780.jpg",
+    "invoice_number": "1134279",
+    "invoice_date": "2018-05-10",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 6.81,
+    "tax": 0.39,
+    "total": 7.2,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Teh (B)",
+        "quantity": 2,
+        "unit_price": 2.2,
+        "amount": 4.4
+      },
+      {
+        "description": "Cham (B)",
+        "quantity": 1,
+        "unit_price": 2.2,
+        "amount": 2.2
+      },
+      {
+        "description": "Take Away",
+        "quantity": 3,
+        "unit_price": 0.2,
+        "amount": 0.6
+      }
+    ],
+    "note": "GST 6%. Item prices GST-inclusive (sum 7.20); subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008042781.jpg",
+    "invoice_number": "1136284",
+    "invoice_date": "2018-05-11",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 1.79,
+    "tax": 0.11,
+    "total": 1.9,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Bunga Kekwa",
+        "quantity": 1,
+        "unit_price": 1.7,
+        "amount": 1.7
+      },
+      {
+        "description": "Take Away",
+        "quantity": 1,
+        "unit_price": 0.2,
+        "amount": 0.2
+      }
+    ],
+    "note": "GST 6%. Item prices GST-inclusive (sum 1.90); subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008042782.jpg",
+    "invoice_number": "1074908",
+    "invoice_date": "2018-04-02",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 6.33,
+    "tax": 0.37,
+    "total": 6.7,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Teh (B)",
+        "quantity": 2,
+        "unit_price": 2.2,
+        "amount": 4.4
+      },
+      {
+        "description": "Herbal Tea",
+        "quantity": 1,
+        "unit_price": 1.7,
+        "amount": 1.7
+      },
+      {
+        "description": "Take Away",
+        "quantity": 3,
+        "unit_price": 0.2,
+        "amount": 0.6
+      }
+    ],
+    "note": "GST 6%. Item prices GST-inclusive (sum 6.70); subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008042783.jpg",
+    "invoice_number": "003621900031366",
+    "invoice_date": "2018-05-11",
+    "supplier_name": "Gerbang Alaf Restaurants Sdn Bhd",
+    "customer_name": null,
+    "subtotal": null,
+    "tax": 1.07,
+    "total": 18.9,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "L McChicken",
+        "quantity": 1,
+        "unit_price": 11.1,
+        "amount": 11.1
+      },
+      {
+        "description": "6Nuggets",
+        "quantity": 1,
+        "unit_price": 7.8,
+        "amount": 7.8
+      }
+    ],
+    "note": "Invoice no from 'INV#' (small print, verify). Prices GST-inclusive; pre-tax subtotal not printed (null). Tax = 'TOTAL INCLUDES 6% GST'. Combo components (L Coke, L Fries, French Cheese Sauce) not priced separately."
+  },
+  {
+    "file_name": "X51008042786.jpg",
+    "invoice_number": "003621900044540",
+    "invoice_date": "2018-05-30",
+    "supplier_name": "Gerbang Alaf Restaurants Sdn Bhd",
+    "customer_name": null,
+    "subtotal": null,
+    "tax": 1.08,
+    "total": 19.0,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "M McChicken",
+        "quantity": 2,
+        "unit_price": 9.5,
+        "amount": 19.0
+      }
+    ],
+    "note": "Invoice no from 'INV#' (small print, verify). Prices GST-inclusive; pre-tax subtotal not printed (null). Unit price derived as 19.00/2. Combo components (M Coke, M Fries) not priced separately."
+  },
+  {
+    "file_name": "X51008042787.jpg",
+    "invoice_number": "36173",
+    "invoice_date": "2018-05-01",
+    "supplier_name": "FISH FARM THAI RESTAURANT",
+    "customer_name": null,
+    "subtotal": 371.0,
+    "tax": 23.37,
+    "total": 340.37,
+    "currency": "MYR",
+    "rounding": -0.02,
+    "service_charge": 18.55,
+    "line_items": [
+      {
+        "description": "FRIED KAMPUNG CHICKEN (1 EKOR)",
+        "quantity": 1,
+        "unit_price": 80.0,
+        "amount": 80.0
+      },
+      {
+        "description": "TOMYAM SEAFOOD (MERAH)",
+        "quantity": 1,
+        "unit_price": 40.0,
+        "amount": 40.0
+      },
+      {
+        "description": "WATERMELON JUICE (BIG)",
+        "quantity": 1,
+        "unit_price": 20.0,
+        "amount": 20.0
+      },
+      {
+        "description": "ORANGE JUICE (BIG)",
+        "quantity": 1,
+        "unit_price": 20.0,
+        "amount": 20.0
+      },
+      {
+        "description": "LALA CHILI PASTE (B)",
+        "quantity": 1,
+        "unit_price": 21.0,
+        "amount": 21.0
+      },
+      {
+        "description": "NASI PUTIH",
+        "quantity": 6,
+        "unit_price": 2.5,
+        "amount": 15.0
+      },
+      {
+        "description": "BBQ TALAPIA",
+        "quantity": 1,
+        "unit_price": 84.0,
+        "amount": 84.0
+      },
+      {
+        "description": "SOTONG STEAM LIME SAUCE",
+        "quantity": 1,
+        "unit_price": 36.0,
+        "amount": 36.0
+      },
+      {
+        "description": "KACANG BOTOL B.PUTIH (B)",
+        "quantity": 1,
+        "unit_price": 15.0,
+        "amount": 15.0
+      },
+      {
+        "description": "TELUR GORENG BAWANG (B)",
+        "quantity": 1,
+        "unit_price": 12.0,
+        "amount": 12.0
+      },
+      {
+        "description": "BUTTER PRAWN (S)",
+        "quantity": 1,
+        "unit_price": 28.0,
+        "amount": 28.0
+      }
+    ],
+    "note": "Legal name printed: Veg Fish Farm Thai Restaurant S/B. Marked (DUPLICATED) copy. Subtotal = 'SUBTOTAL' (net sales); total = Grand Total = 371.00 + 18.55 service charge + 23.37 GST (6%) - 0.02 rounding."
+  },
+  {
+    "file_name": "X51008042791.jpg",
+    "invoice_number": "1128507",
+    "invoice_date": "2018-05-06",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 2.27,
+    "tax": 0.13,
+    "total": 2.4,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Kopi (B)",
+        "quantity": 1,
+        "unit_price": 2.2,
+        "amount": 2.2
+      },
+      {
+        "description": "Take Away",
+        "quantity": 1,
+        "unit_price": 0.2,
+        "amount": 0.2
+      }
+    ],
+    "note": "GST 6%. Item prices GST-inclusive (sum 2.40); subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008042792.jpg",
+    "invoice_number": "1128461",
+    "invoice_date": "2018-05-06",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 4.72,
+    "tax": 0.28,
+    "total": 5.0,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Teh (B)",
+        "quantity": 1,
+        "unit_price": 2.2,
+        "amount": 2.2
+      },
+      {
+        "description": "Milo (B)",
+        "quantity": 1,
+        "unit_price": 2.8,
+        "amount": 2.8
+      }
+    ],
+    "note": "GST 6%. Item prices GST-inclusive (sum 5.00); subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008042793.jpg",
+    "invoice_number": "74285",
+    "invoice_date": "2018-05-03",
+    "supplier_name": "SANG KEE CHERAS RESTAURANT",
+    "customer_name": null,
+    "subtotal": 2.36,
+    "tax": 0.14,
+    "total": 2.5,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "ALL SOFT DRINK CAN",
+        "quantity": 1,
+        "unit_price": 2.5,
+        "amount": 2.5
+      }
+    ],
+    "note": "Invoice no from 'NO.'. GST 6%. Item price GST-inclusive; subtotal 2.36 = taxable amount in GST summary (the printed 'SUB-TOTAL' 2.50 is GST-inclusive)."
+  },
+  {
+    "file_name": "X51008063849.jpg",
+    "invoice_number": null,
+    "invoice_date": "2018-05-28",
+    "supplier_name": "MR. D.I.Y. (M) SDN BHD",
+    "customer_name": null,
+    "subtotal": 2.55,
+    "tax": 0.15,
+    "total": 2.7,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "UNI CLASSIC QUALITY BOND UC-1701B 17 *S WA20 - 6/144",
+        "quantity": 1,
+        "unit_price": 2.7,
+        "amount": 2.7
+      }
+    ],
+    "note": "No labeled invoice/receipt number (only an unlabeled terminal code 'T3 R000059251'), so invoice_number is null. GST 6%; subtotal = GST summary amount."
+  },
+  {
+    "file_name": "X51008064061.jpg",
+    "invoice_number": null,
+    "invoice_date": "2018-05-03",
+    "supplier_name": "MR. D.I.Y. (M) SDN BHD",
+    "customer_name": null,
+    "subtotal": 65.28,
+    "tax": 3.92,
+    "total": 69.2,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "ARTLINE WHITEBOARD MAKER PEN 500A (R",
+        "quantity": 1,
+        "unit_price": 3.1,
+        "amount": 3.1
+      },
+      {
+        "description": "ARTLINE WHITEBOARD MAKER PEN 500A (B",
+        "quantity": 1,
+        "unit_price": 3.1,
+        "amount": 3.1
+      },
+      {
+        "description": "MAGNETIC WHITEBOARD LD001# 120*90CM",
+        "quantity": 1,
+        "unit_price": 63.0,
+        "amount": 63.0
+      }
+    ],
+    "note": "No labeled invoice number (only unlabeled terminal code 'T1 R000090406'), so null. GST 6%; item prices GST-inclusive (sum 69.20); subtotal = GST summary amount. Item names are truncated as printed."
+  },
+  {
+    "file_name": "X51008099041.jpg",
+    "invoice_number": "1219461",
+    "invoice_date": "2018-06-30",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 4.2,
+    "tax": 0.0,
+    "total": 4.2,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Coke",
+        "quantity": 1,
+        "unit_price": 2.1,
+        "amount": 2.1
+      },
+      {
+        "description": "Soya Bean",
+        "quantity": 1,
+        "unit_price": 2.1,
+        "amount": 2.1
+      }
+    ],
+    "note": "Zero-rated (ZRL 0%). Subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008099043.jpg",
+    "invoice_number": "1207108",
+    "invoice_date": "2018-06-23",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 4.6,
+    "tax": 0.0,
+    "total": 4.6,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Teh (B)",
+        "quantity": 1,
+        "unit_price": 2.1,
+        "amount": 2.1
+      },
+      {
+        "description": "Cham (B)",
+        "quantity": 1,
+        "unit_price": 2.1,
+        "amount": 2.1
+      },
+      {
+        "description": "Take Away",
+        "quantity": 2,
+        "unit_price": 0.2,
+        "amount": 0.4
+      }
+    ],
+    "note": "Zero-rated (ZRL 0%). Subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008099044.jpg",
+    "invoice_number": "1199976",
+    "invoice_date": "2018-06-18",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 6.5,
+    "tax": 0.0,
+    "total": 6.5,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Teh (B)",
+        "quantity": 1,
+        "unit_price": 2.1,
+        "amount": 2.1
+      },
+      {
+        "description": "Cham (B)",
+        "quantity": 1,
+        "unit_price": 2.1,
+        "amount": 2.1
+      },
+      {
+        "description": "Soya Bean",
+        "quantity": 1,
+        "unit_price": 1.7,
+        "amount": 1.7
+      },
+      {
+        "description": "Take Away",
+        "quantity": 3,
+        "unit_price": 0.2,
+        "amount": 0.6
+      }
+    ],
+    "note": "Zero-rated (ZRL 0%). Subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008099046.jpg",
+    "invoice_number": "1188875",
+    "invoice_date": "2018-06-12",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 4.6,
+    "tax": 0.0,
+    "total": 4.6,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Teh (B)",
+        "quantity": 1,
+        "unit_price": 2.1,
+        "amount": 2.1
+      },
+      {
+        "description": "Cham (B)",
+        "quantity": 1,
+        "unit_price": 2.1,
+        "amount": 2.1
+      },
+      {
+        "description": "Take Away",
+        "quantity": 2,
+        "unit_price": 0.2,
+        "amount": 0.4
+      }
+    ],
+    "note": "Zero-rated (ZRL 0%). Subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008099047.jpg",
+    "invoice_number": "1203856",
+    "invoice_date": "2018-06-21",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 4.6,
+    "tax": 0.0,
+    "total": 4.6,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Teh (B)",
+        "quantity": 1,
+        "unit_price": 2.1,
+        "amount": 2.1
+      },
+      {
+        "description": "Cham (B)",
+        "quantity": 1,
+        "unit_price": 2.1,
+        "amount": 2.1
+      },
+      {
+        "description": "Take Away",
+        "quantity": 2,
+        "unit_price": 0.2,
+        "amount": 0.4
+      }
+    ],
+    "note": "Zero-rated (ZRL 0%). Subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008099048.jpg",
+    "invoice_number": "1183154",
+    "invoice_date": "2018-06-09",
+    "supplier_name": "RESTORAN WAN SHENG",
+    "customer_name": null,
+    "subtotal": 4.8,
+    "tax": 0.0,
+    "total": 4.8,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "Teh (B)",
+        "quantity": 1,
+        "unit_price": 2.2,
+        "amount": 2.2
+      },
+      {
+        "description": "Cham (B)",
+        "quantity": 1,
+        "unit_price": 2.2,
+        "amount": 2.2
+      },
+      {
+        "description": "Take Away",
+        "quantity": 2,
+        "unit_price": 0.2,
+        "amount": 0.4
+      }
+    ],
+    "note": "Zero-rated (ZRL 0%). Subtotal = 'Total (Excluding GST)'."
+  },
+  {
+    "file_name": "X51008099049.jpg",
+    "invoice_number": "274898",
+    "invoice_date": "2018-06-15",
+    "supplier_name": "PappaRich BMC",
+    "customer_name": null,
+    "subtotal": 15.67,
+    "tax": 0.0,
+    "total": 15.67,
+    "currency": "MYR",
+    "rounding": -0.02,
+    "service_charge": 1.55,
+    "line_items": [
+      {
+        "description": "B02 HALF BL EGG E",
+        "quantity": 1,
+        "unit_price": 4.53,
+        "amount": 4.53
+      },
+      {
+        "description": "B03 HNN TST+b+k E",
+        "quantity": 1,
+        "unit_price": 5.57,
+        "amount": 5.57
+      },
+      {
+        "description": "D19 CHAM (I) E",
+        "quantity": 1,
+        "unit_price": 5.57,
+        "amount": 5.57
+      }
+    ],
+    "note": "Invoice no taken from 'Chk' (check number). Item quantities (1 each) read from the left column. GST at 0%; total = 15.67 + 1.55 service charge - 0.02 rounding = 17.20 ('TTL ATF RND')."
+  },
+  {
+    "file_name": "X51008099054.jpg",
+    "invoice_number": "514658",
+    "invoice_date": "2018-06-11",
+    "supplier_name": "10 GRAM Gourmet Sbn Bhd",
+    "customer_name": null,
+    "subtotal": 15.0,
+    "tax": 0.0,
+    "total": 15.0,
+    "currency": "MYR",
+    "rounding": null,
+    "service_charge": null,
+    "line_items": [
+      {
+        "description": "P02 Spaghetti Aglio Olio Chicken Breast",
+        "quantity": 1,
+        "unit_price": 15.0,
+        "amount": 15.0
+      }
+    ],
+    "note": "Invoice no taken from 'Check #'. Supplier spelled 'Sbn' as printed. GST 0%."
+  }
+]

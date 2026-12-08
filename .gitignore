@@ -1,7 +1,7 @@
 # Secrets (API key kokhono GitHub e jawa jabe na)
 .env
 .env.*
-!.env.example
+.env.example
 
 # Node
 node_modules/
