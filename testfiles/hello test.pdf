@@ -1,0 +1,11 @@
+Invoice Number,INV-2001
+Invoice Date,2024-03-05
+Supplier,Acme Ltd
+Customer,Globex Inc
+Currency,USD
+Description,Qty,Unit Price,Amount
+Widget,2,25.00,50.00
+Gadget,1,50.00,50.00
+Subtotal,,,100.00
+Tax,,,10.00
+Total,,,110.00

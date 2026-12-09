@@ -2,7 +2,7 @@ const API = process.env.API_URL ?? 'http://localhost:4000/api';
 
 async function upload(name: string, content: string | Buffer) {
     const fd = new FormData();
-    fd.append('files', new Blob([content]), name);
+    fd.append('files', new Blob([new Uint8Array(Buffer.from(content))]), name);
     const r = await fetch(`${API}/documents`, { method: 'POST', body: fd });
     return (await r.json())[0];
 }
@@ -45,7 +45,7 @@ describe('API', () => {
         expect(typeof r.requeued).toBe('number');
     });
 
-    describe('CSV invoice (needs ANTHROPIC_API_KEY)', () => {
+    describe('CSV invoice (needs GEMINI_API_KEY)', () => {
         let id: string;
         const num = `INV-${Date.now()}`;
         const csv = `Invoice Number,${num}\nInvoice Date,2024-03-05\nSupplier,Acme Ltd\nCustomer,Globex Inc\nCurrency,USD\nDescription,Qty,Unit Price,Amount\nWidget,2,25.00,50.00\nGadget,1,50.00,50.00\nSubtotal,,,100.00\nTax,,,10.00\nTotal,,,110.00\n`;

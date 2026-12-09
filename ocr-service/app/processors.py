@@ -1,6 +1,6 @@
+import csv
 import io
 import os
-
 import fitz  
 import pandas as pd
 import pytesseract
@@ -96,14 +96,25 @@ def process_image(path):
 
 
 def _read_csv(path):
+    rows = None
     for enc in ("utf-8-sig", "latin-1"):
         try:
-            return {"csv": pd.read_csv(path, dtype=str, header=None, sep=None, engine="python",
-                                       encoding=enc, on_bad_lines="skip")}
+            with open(path, newline="", encoding=enc) as fh:
+                sample = fh.read(4096)
+                fh.seek(0)
+                try:
+                    dialect = csv.Sniffer().sniff(sample, delimiters=",;\t|")
+                except csv.Error:
+                    dialect = csv.excel
+                rows = list(csv.reader(fh, dialect))
+            break
         except UnicodeDecodeError:
             continue
-    raise ProcessingError("Could not decode CSV")
-
+    if rows is None:
+        raise ProcessingError("Could not decode CSV")
+    width = max((len(r) for r in rows), default=0)
+    data = [[(c.strip() or None) for c in r] + [None] * (width - len(r)) for r in rows]
+    return {"csv": pd.DataFrame(data, dtype=object)}
 
 def process_spreadsheet(path):
     ext = os.path.splitext(path)[1].lower()

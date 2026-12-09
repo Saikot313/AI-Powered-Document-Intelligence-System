@@ -9,6 +9,7 @@ import { DocumentEntity } from './document.entity';
 import { normalizeInvoice } from './normalize';
 import { ValidationService } from './validation.service';
 import { VectorService } from './vector.service';
+import { reconcile } from './reconcile';
 
 @Injectable()
 export class DocumentsService implements OnModuleInit {
@@ -134,6 +135,18 @@ export class DocumentsService implements OnModuleInit {
         }
         return (await this.list({ q, status, limit: '100' })).items;
     }
+
+    async reconcile(only?: string) {
+        const rows = await this.repo.query(
+            `SELECT d.id, d."originalName", d.metadata->>'type' AS type, x.inv
+       FROM documents d,
+            jsonb_array_elements(COALESCE(d.result->'invoices', '[]'::jsonb)) AS x(inv)
+       WHERE d.status IN ('completed', 'needs_review') AND x.inv->>'invoice_number' IS NOT NULL`,
+        );
+        const groups = reconcile(rows.map((r: any) => ({ id: r.id, originalName: r.originalName, type: r.type, inv: r.inv })));
+        return only === 'mismatch' ? groups.filter((g) => g.status === 'mismatch') : groups;
+    }
+
 
     async stats() {
         const rows = await this.repo.query(`SELECT status, count(*)::int AS count, avg("processingMs")::int AS avg_ms FROM documents GROUP BY status`);

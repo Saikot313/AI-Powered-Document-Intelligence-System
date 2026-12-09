@@ -21,16 +21,25 @@ Rules:
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
+export interface ExtractResult {
+    invoices: Invoice[];
+    truncated: { analysed: number; total: number } | null;
+}
+
 @Injectable()
 export class ExtractionService {
-    async extract(pages: Page[]): Promise<Invoice[]> {
-        const chunks = this.chunk(pages).slice(0, MAX_CHUNKS);
+    async extract(pages: Page[]): Promise<ExtractResult> {
+        const all = this.chunk(pages);
+        const chunks = all.slice(0, MAX_CHUNKS);
         const out: Invoice[] = [];
         for (let i = 0; i < chunks.length; i += CONCURRENCY) {
             const res = await Promise.all(chunks.slice(i, i + CONCURRENCY).map((c) => this.callLlm(c)));
             res.forEach((r) => out.push(...r));
         }
-        return out;
+        return {
+            invoices: out,
+            truncated: all.length > MAX_CHUNKS ? { analysed: MAX_CHUNKS, total: all.length } : null,
+        };
     }
 
     private chunk(pages: Page[]): string[] {
@@ -78,16 +87,27 @@ export class ExtractionService {
     }
 
     private async callLlm(text: string): Promise<Invoice[]> {
-        const data = await this.post(text);
-        const raw = (data?.candidates?.[0]?.content?.parts ?? []).map((p: any) => p.text ?? '').join('');
-        if (!raw) throw new Error('Gemini returned an empty response (possibly blocked)');
-        const json = raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1);
-        let parsed: any;
-        try {
-            parsed = JSON.parse(json);
-        } catch {
-            throw new Error('LLM returned invalid JSON');
+        let lastError = 'LLM returned invalid JSON';
+        for (let attempt = 0; attempt < 2; attempt++) {
+            const data = await this.post(text);
+            const raw = (data?.candidates?.[0]?.content?.parts ?? []).map((p: any) => p.text ?? '').join('');
+            if (!raw) {
+                lastError = 'Gemini returned an empty response (possibly blocked)';
+                continue;
+            }
+            let parsed: any;
+            try {
+                parsed = JSON.parse(raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1));
+            } catch {
+                lastError = 'LLM returned invalid JSON';
+                continue;
+            }
+            if (!Array.isArray(parsed?.invoices)) {
+                lastError = 'LLM JSON has no "invoices" array';
+                continue;
+            }
+            return parsed.invoices.map(normalizeInvoice);
         }
-        return (Array.isArray(parsed?.invoices) ? parsed.invoices : []).map(normalizeInvoice);
+        throw new Error(lastError);
     }
 }

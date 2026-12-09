@@ -115,3 +115,9 @@ def test_unsupported_type_raises(tmp_path):
     f.write_text("hello")
     with pytest.raises(ProcessingError):
         process_file(str(f))
+
+def test_csv_with_uneven_columns_keeps_all_rows(tmp_path):
+    f = tmp_path / "ragged.csv"
+    f.write_text("Invoice Number,INV-1\nDescription,Qty,Price,Amount\nWidget,2,25.00,50.00\nTotal,,,50.00\n")
+    text = process_file(str(f))["pages"][0]["text"]
+    assert "Widget" in text and "50.00" in text

@@ -7,6 +7,7 @@ import { ExtractionService } from './extraction.service';
 import { OcrClient } from './ocr-client.service';
 import { ValidationService } from './validation.service';
 import { VectorService } from './vector.service';
+import { checkGrounding } from './grounding';
 
 @Processor('documents', { concurrency: Number(process.env.WORKER_CONCURRENCY ?? 2) })
 export class DocumentsProcessor extends WorkerHost {
@@ -43,9 +44,17 @@ export class DocumentsProcessor extends WorkerHost {
             this.log(doc, 'text_extracted', { pages: ext.pages.length, ocrPages: ext.meta?.ocr_pages ?? 0, warnings: ext.warnings.length });
             await this.repo.save(doc);
 
-            const invoices = await this.extraction.extract(ext.pages);
+            const { invoices, truncated } = await this.extraction.extract(ext.pages);
 
             const issues = await this.validation.validateAll(invoices, doc.id);
+            issues.push(...checkGrounding(invoices, text));
+            if (truncated) {
+                issues.push({
+                    invoiceIndex: -1, field: 'document', code: 'TRUNCATED_EXTRACTION', severity: 'error',
+                    message: `Only the first ${truncated.analysed} of ${truncated.total} text sections were analysed; some invoices may be missing`,
+                });
+            }
+
             doc.result = { invoices };
             doc.validationErrors = issues;
             doc.status = issues.some((i) => i.severity === 'error') ? 'needs_review' : 'completed';

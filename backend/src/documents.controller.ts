@@ -48,4 +48,5 @@ export class DocumentsController {
     }
 
     @Get('stats') stats() { return this.s.stats(); }
+    @Get('reconcile') reconcile(@Query('only') only?: string) { return this.s.reconcile(only); }
 }
