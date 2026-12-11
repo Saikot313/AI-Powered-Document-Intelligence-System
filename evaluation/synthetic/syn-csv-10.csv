@@ -1,0 +1,14 @@
+Invoice Number,SYN-0049
+Invoice Date,2024-01-28
+Supplier,Summit Hardware
+Customer,Umbrella Corp
+Currency,EUR
+
+Description,Qty,Unit Price,Amount
+Whiteboard,9,300.41,2703.69
+Desk lamp,2,417.15,834.3
+Shipping fee,5,117.6,588.0
+Monitor,3,154.62,463.86
+Subtotal,,,4589.85
+Tax,,,229.49
+Total,,,4819.34

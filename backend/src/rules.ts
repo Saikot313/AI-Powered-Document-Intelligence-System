@@ -7,11 +7,11 @@ export function validateInvoice(inv: Invoice, i: number, today = new Date()): Va
     const add = (field: string, code: string, message: string, severity: 'error' | 'warning' = 'error') =>
         out.push({ invoiceIndex: i, field, code, severity, message });
 
-    const required = ['invoice_number', 'invoice_date', 'supplier_name', 'customer_name', 'total', 'currency'];
+    const required = ['invoice_number', 'invoice_date', 'supplier_name', 'total', 'currency'];
     for (const f of required) {
         if ((inv as any)[f] === null || (inv as any)[f] === undefined) add(f, 'MISSING_FIELD', `${f} is missing`);
     }
-    for (const f of ['subtotal', 'tax']) {
+    for (const f of ['subtotal', 'tax', 'customer_name']) {
         if ((inv as any)[f] === null) add(f, 'MISSING_FIELD', `${f} is missing`, 'warning');
     }
 

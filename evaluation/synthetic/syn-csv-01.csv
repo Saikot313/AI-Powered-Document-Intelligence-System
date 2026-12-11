@@ -1,0 +1,13 @@
+Invoice Number,SYN-0040
+Invoice Date,2024-11-29
+Supplier,Northwind Traders
+Customer,Soylent Co
+Currency,USD
+
+Description,Qty,Unit Price,Amount
+Maintenance plan,1,375.77,375.77
+Laptop stand,1,499.95,499.95
+Whiteboard,6,115.99,695.94
+Subtotal,,,1571.66
+Tax,,,0.0
+Total,,,1571.66

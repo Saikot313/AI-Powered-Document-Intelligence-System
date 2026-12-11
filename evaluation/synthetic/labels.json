@@ -1,0 +1,1206 @@
+{
+  "syn-pdf-01.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0001",
+        "invoice_date": "2024-09-15",
+        "supplier_name": "Lotus Office Mart",
+        "customer_name": "Globex Inc",
+        "subtotal": 1719.28,
+        "tax": 0.0,
+        "total": 1719.28,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 461.96
+          },
+          {
+            "amount": 679.94
+          },
+          {
+            "amount": 432.27
+          },
+          {
+            "amount": 145.11
+          }
+        ]
+      }
+    ]
+  },
+  "syn-pdf-02.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0002",
+        "invoice_date": "2024-06-21",
+        "supplier_name": "Blue Harbor Supplies",
+        "customer_name": "Globex Inc",
+        "subtotal": 4661.17,
+        "tax": 233.06,
+        "total": 4894.23,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "amount": 2373.52
+          },
+          {
+            "amount": 380.61
+          },
+          {
+            "amount": 1051.74
+          },
+          {
+            "amount": 855.3
+          }
+        ]
+      }
+    ]
+  },
+  "syn-pdf-03.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0003",
+        "invoice_date": "2024-11-12",
+        "supplier_name": "Sunrise Stationery",
+        "customer_name": "Wayne Enterprises",
+        "subtotal": 4494.16,
+        "tax": 449.42,
+        "total": 4943.58,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 2022.65
+          },
+          {
+            "amount": 2163.44
+          },
+          {
+            "amount": 308.07
+          }
+        ]
+      }
+    ]
+  },
+  "syn-pdf-04.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0004",
+        "invoice_date": "2024-08-20",
+        "supplier_name": "Sunrise Stationery",
+        "customer_name": "Initech LLC",
+        "subtotal": 2407.44,
+        "tax": 0.0,
+        "total": 2407.44,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "amount": 1550.68
+          },
+          {
+            "amount": 856.76
+          }
+        ]
+      }
+    ]
+  },
+  "syn-pdf-05.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0005",
+        "invoice_date": "2024-07-13",
+        "supplier_name": "Orbit Tech Solutions",
+        "customer_name": null,
+        "subtotal": 1421.24,
+        "tax": 71.06,
+        "total": 1492.3,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 613.04
+          },
+          {
+            "amount": 808.2
+          }
+        ]
+      }
+    ]
+  },
+  "syn-pdf-06.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0006",
+        "invoice_date": "2024-09-12",
+        "supplier_name": "Delta Logistics",
+        "customer_name": "Hooli Group",
+        "subtotal": 3087.52,
+        "tax": 308.75,
+        "total": 3396.27,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "amount": 1647.16
+          },
+          {
+            "amount": 1221.48
+          },
+          {
+            "amount": 218.88
+          }
+        ]
+      }
+    ]
+  },
+  "syn-pdf-07.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0007",
+        "invoice_date": "2024-03-11",
+        "supplier_name": "Summit Hardware",
+        "customer_name": "Stark Retail",
+        "subtotal": 6643.81,
+        "tax": 332.19,
+        "total": 6976.0,
+        "currency": "USD",
+        "line_items": [
+          {
+            "amount": 2446.11
+          },
+          {
+            "amount": 2170.7
+          },
+          {
+            "amount": 2027.0
+          }
+        ]
+      }
+    ]
+  },
+  "syn-pdf-08.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0008",
+        "invoice_date": "2024-08-27",
+        "supplier_name": "Summit Hardware",
+        "customer_name": "Umbrella Corp",
+        "subtotal": 3292.78,
+        "tax": 493.92,
+        "total": 3786.7,
+        "currency": "USD",
+        "line_items": [
+          {
+            "amount": 1191.24
+          },
+          {
+            "amount": 2101.54
+          }
+        ]
+      }
+    ]
+  },
+  "syn-pdf-09.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0009",
+        "invoice_date": "2024-02-24",
+        "supplier_name": "Orbit Tech Solutions",
+        "customer_name": "Soylent Co",
+        "subtotal": 3851.89,
+        "tax": 192.59,
+        "total": 4044.48,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 361.32
+          },
+          {
+            "amount": 583.03
+          },
+          {
+            "amount": 477.14
+          },
+          {
+            "amount": 2430.4
+          }
+        ]
+      }
+    ]
+  },
+  "syn-pdf-10.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0010",
+        "invoice_date": "2024-06-06",
+        "supplier_name": "Greenfield Foods",
+        "customer_name": "Globex Inc",
+        "subtotal": 5851.82,
+        "tax": 585.18,
+        "total": 6437.0,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 4136.85
+          },
+          {
+            "amount": 1654.6
+          },
+          {
+            "amount": 60.37
+          }
+        ]
+      }
+    ]
+  },
+  "syn-pdf-11.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0011",
+        "invoice_date": "2024-10-08",
+        "supplier_name": "Apex Industrial Ltd",
+        "customer_name": "Umbrella Corp",
+        "subtotal": 6728.25,
+        "tax": 336.41,
+        "total": 7064.66,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "amount": 3271.44
+          },
+          {
+            "amount": 3456.81
+          }
+        ]
+      }
+    ]
+  },
+  "syn-pdf-12.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0012",
+        "invoice_date": "2024-10-10",
+        "supplier_name": "Greenfield Foods",
+        "customer_name": null,
+        "subtotal": 4864.99,
+        "tax": 486.5,
+        "total": 5351.49,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 1012.5
+          },
+          {
+            "amount": 1331.16
+          },
+          {
+            "amount": 2056.41
+          },
+          {
+            "amount": 464.92
+          }
+        ]
+      }
+    ]
+  },
+  "syn-pdf-13.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0013",
+        "invoice_date": "2024-05-22",
+        "supplier_name": "Maple Leaf Trading",
+        "customer_name": "Initech LLC",
+        "subtotal": 548.85,
+        "tax": 0.0,
+        "total": 548.85,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 118.33
+          },
+          {
+            "amount": 430.52
+          }
+        ]
+      }
+    ]
+  },
+  "syn-pdf-14.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0014",
+        "invoice_date": "2024-11-26",
+        "supplier_name": "Blue Harbor Supplies",
+        "customer_name": "Globex Inc",
+        "subtotal": 6105.97,
+        "tax": 0.0,
+        "total": 6105.97,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "amount": 694.75
+          },
+          {
+            "amount": 662.4
+          },
+          {
+            "amount": 1288.02
+          },
+          {
+            "amount": 3460.8
+          }
+        ]
+      }
+    ]
+  },
+  "syn-multi-01.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0015",
+        "invoice_date": "2024-02-08",
+        "supplier_name": "Maple Leaf Trading",
+        "customer_name": "Soylent Co",
+        "subtotal": 1420.36,
+        "tax": 71.02,
+        "total": 1491.38,
+        "currency": "USD",
+        "line_items": [
+          {
+            "amount": 396.6
+          },
+          {
+            "amount": 595.12
+          },
+          {
+            "amount": 428.64
+          }
+        ]
+      },
+      {
+        "invoice_number": "SYN-0016",
+        "invoice_date": "2024-09-03",
+        "supplier_name": "Greenfield Foods",
+        "customer_name": "Soylent Co",
+        "subtotal": 833.93,
+        "tax": 125.09,
+        "total": 959.02,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "amount": 484.65
+          },
+          {
+            "amount": 349.28
+          }
+        ]
+      },
+      {
+        "invoice_number": "SYN-0017",
+        "invoice_date": "2024-05-26",
+        "supplier_name": "Delta Logistics",
+        "customer_name": "Hooli Group",
+        "subtotal": 2810.88,
+        "tax": 421.63,
+        "total": 3232.51,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "amount": 492.73
+          },
+          {
+            "amount": 2318.15
+          }
+        ]
+      }
+    ]
+  },
+  "syn-multi-02.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0018",
+        "invoice_date": "2024-09-14",
+        "supplier_name": "Summit Hardware",
+        "customer_name": "Initech LLC",
+        "subtotal": 516.33,
+        "tax": 77.45,
+        "total": 593.78,
+        "currency": "USD",
+        "line_items": [
+          {
+            "amount": 316.53
+          },
+          {
+            "amount": 199.8
+          }
+        ]
+      },
+      {
+        "invoice_number": "SYN-0019",
+        "invoice_date": "2024-08-02",
+        "supplier_name": "Lotus Office Mart",
+        "customer_name": "Wayne Enterprises",
+        "subtotal": 3013.44,
+        "tax": 0.0,
+        "total": 3013.44,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "amount": 678.46
+          },
+          {
+            "amount": 819.48
+          },
+          {
+            "amount": 1268.8
+          },
+          {
+            "amount": 246.7
+          }
+        ]
+      },
+      {
+        "invoice_number": "SYN-0020",
+        "invoice_date": "2024-01-05",
+        "supplier_name": "Maple Leaf Trading",
+        "customer_name": "Wayne Enterprises",
+        "subtotal": 2384.01,
+        "tax": 0.0,
+        "total": 2384.01,
+        "currency": "USD",
+        "line_items": [
+          {
+            "amount": 738.9
+          },
+          {
+            "amount": 488.46
+          },
+          {
+            "amount": 1156.65
+          }
+        ]
+      }
+    ]
+  },
+  "syn-multi-03.pdf": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0021",
+        "invoice_date": "2024-12-07",
+        "supplier_name": "Summit Hardware",
+        "customer_name": "Umbrella Corp",
+        "subtotal": 9516.73,
+        "tax": 0.0,
+        "total": 9516.73,
+        "currency": "USD",
+        "line_items": [
+          {
+            "amount": 751.68
+          },
+          {
+            "amount": 665.7
+          },
+          {
+            "amount": 3179.25
+          },
+          {
+            "amount": 4920.1
+          }
+        ]
+      },
+      {
+        "invoice_number": "SYN-0022",
+        "invoice_date": "2024-06-24",
+        "supplier_name": "Greenfield Foods",
+        "customer_name": "Hooli Group",
+        "subtotal": 1164.43,
+        "tax": 58.22,
+        "total": 1222.65,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "amount": 745.0
+          },
+          {
+            "amount": 419.43
+          }
+        ]
+      },
+      {
+        "invoice_number": "SYN-0023",
+        "invoice_date": "2024-10-09",
+        "supplier_name": "Delta Logistics",
+        "customer_name": "Wayne Enterprises",
+        "subtotal": 4301.48,
+        "tax": 645.22,
+        "total": 4946.7,
+        "currency": "USD",
+        "line_items": [
+          {
+            "amount": 2908.71
+          },
+          {
+            "amount": 6.76
+          },
+          {
+            "amount": 961.11
+          },
+          {
+            "amount": 424.9
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xlsx-01.xlsx": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0024",
+        "invoice_date": "2024-01-21",
+        "supplier_name": "Sunrise Stationery",
+        "customer_name": "Initech LLC",
+        "subtotal": 2413.26,
+        "tax": 0.0,
+        "total": 2413.26,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 1760.04
+          },
+          {
+            "amount": 653.22
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xlsx-02.xlsx": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0025",
+        "invoice_date": "2024-07-29",
+        "supplier_name": "Greenfield Foods",
+        "customer_name": "Umbrella Corp",
+        "subtotal": 6909.5,
+        "tax": 690.95,
+        "total": 7600.45,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 3759.9
+          },
+          {
+            "amount": 1731.92
+          },
+          {
+            "amount": 1323.9
+          },
+          {
+            "amount": 93.78
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xlsx-03.xlsx": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0026",
+        "invoice_date": "2024-05-22",
+        "supplier_name": "Sunrise Stationery",
+        "customer_name": "Hooli Group",
+        "subtotal": 3110.16,
+        "tax": 311.02,
+        "total": 3421.18,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "amount": 415.16
+          },
+          {
+            "amount": 1424.64
+          },
+          {
+            "amount": 461.4
+          },
+          {
+            "amount": 808.96
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xlsx-04.xlsx": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0027",
+        "invoice_date": "2024-09-18",
+        "supplier_name": "Blue Harbor Supplies",
+        "customer_name": "Stark Retail",
+        "subtotal": 3666.01,
+        "tax": 366.6,
+        "total": 4032.61,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 878.26
+          },
+          {
+            "amount": 466.95
+          },
+          {
+            "amount": 119.7
+          },
+          {
+            "amount": 2201.1
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xlsx-05.xlsx": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0028",
+        "invoice_date": "2024-06-18",
+        "supplier_name": "Lotus Office Mart",
+        "customer_name": "Umbrella Corp",
+        "subtotal": 4108.43,
+        "tax": 0.0,
+        "total": 4108.43,
+        "currency": "USD",
+        "line_items": [
+          {
+            "amount": 262.36
+          },
+          {
+            "amount": 3104.91
+          },
+          {
+            "amount": 741.16
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xlsx-06.xlsx": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0029",
+        "invoice_date": "2024-06-03",
+        "supplier_name": "Delta Logistics",
+        "customer_name": "Wayne Enterprises",
+        "subtotal": 5796.74,
+        "tax": 289.84,
+        "total": 6086.58,
+        "currency": "USD",
+        "line_items": [
+          {
+            "amount": 1165.22
+          },
+          {
+            "amount": 1397.15
+          },
+          {
+            "amount": 852.48
+          },
+          {
+            "amount": 2381.89
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xlsx-07.xlsx": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0030",
+        "invoice_date": "2024-03-27",
+        "supplier_name": "Blue Harbor Supplies",
+        "customer_name": "Umbrella Corp",
+        "subtotal": 7179.54,
+        "tax": 1076.93,
+        "total": 8256.47,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "amount": 3053.0
+          },
+          {
+            "amount": 1411.02
+          },
+          {
+            "amount": 2715.52
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xlsx-08.xlsx": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0031",
+        "invoice_date": "2024-05-05",
+        "supplier_name": "Maple Leaf Trading",
+        "customer_name": null,
+        "subtotal": 2969.12,
+        "tax": 148.46,
+        "total": 3117.58,
+        "currency": "USD",
+        "line_items": [
+          {
+            "amount": 1352.12
+          },
+          {
+            "amount": 1617.0
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xlsx-09.xlsx": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0032",
+        "invoice_date": "2024-02-24",
+        "supplier_name": "Delta Logistics",
+        "customer_name": "Initech LLC",
+        "subtotal": 3502.56,
+        "tax": 0.0,
+        "total": 3502.56,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 1442.32
+          },
+          {
+            "amount": 1748.04
+          },
+          {
+            "amount": 312.2
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xlsx-10.xlsx": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0033",
+        "invoice_date": "2024-09-15",
+        "supplier_name": "Delta Logistics",
+        "customer_name": "Soylent Co",
+        "subtotal": 7679.85,
+        "tax": 1151.98,
+        "total": 8831.83,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "amount": 1836.6
+          },
+          {
+            "amount": 461.9
+          },
+          {
+            "amount": 2683.6
+          },
+          {
+            "amount": 2697.75
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xls-01.xls": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0034",
+        "invoice_date": "2024-09-23",
+        "supplier_name": "Maple Leaf Trading",
+        "customer_name": "Hooli Group",
+        "subtotal": 2749.32,
+        "tax": 274.93,
+        "total": 3024.25,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 1066.4
+          },
+          {
+            "amount": 1682.92
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xls-02.xls": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0035",
+        "invoice_date": "2024-12-21",
+        "supplier_name": "Apex Industrial Ltd",
+        "customer_name": "Hooli Group",
+        "subtotal": 1988.92,
+        "tax": 99.45,
+        "total": 2088.37,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 605.35
+          },
+          {
+            "amount": 979.56
+          },
+          {
+            "amount": 404.01
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xls-03.xls": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0036",
+        "invoice_date": "2024-10-26",
+        "supplier_name": "Northwind Traders",
+        "customer_name": "Soylent Co",
+        "subtotal": 1892.28,
+        "tax": 283.84,
+        "total": 2176.12,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "amount": 1641.54
+          },
+          {
+            "amount": 250.74
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xls-04.xls": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0037",
+        "invoice_date": "2024-05-19",
+        "supplier_name": "Delta Logistics",
+        "customer_name": "Stark Retail",
+        "subtotal": 8500.53,
+        "tax": 425.03,
+        "total": 8925.56,
+        "currency": "USD",
+        "line_items": [
+          {
+            "amount": 2992.22
+          },
+          {
+            "amount": 1899.94
+          },
+          {
+            "amount": 3608.37
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xls-05.xls": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0038",
+        "invoice_date": "2024-12-05",
+        "supplier_name": "Northwind Traders",
+        "customer_name": "Globex Inc",
+        "subtotal": 8919.55,
+        "tax": 1337.93,
+        "total": 10257.48,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "amount": 2544.29
+          },
+          {
+            "amount": 3681.36
+          },
+          {
+            "amount": 2693.9
+          }
+        ]
+      }
+    ]
+  },
+  "syn-xls-06.xls": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0039",
+        "invoice_date": "2024-07-13",
+        "supplier_name": "Orbit Tech Solutions",
+        "customer_name": "Soylent Co",
+        "subtotal": 1258.95,
+        "tax": 188.84,
+        "total": 1447.79,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "amount": 89.67
+          },
+          {
+            "amount": 1169.28
+          }
+        ]
+      }
+    ]
+  },
+  "syn-csv-01.csv": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0040",
+        "invoice_date": "2024-11-29",
+        "supplier_name": "Northwind Traders",
+        "customer_name": "Soylent Co",
+        "subtotal": 1571.66,
+        "tax": 0.0,
+        "total": 1571.66,
+        "currency": "USD",
+        "line_items": [
+          {
+            "amount": 375.77
+          },
+          {
+            "amount": 499.95
+          },
+          {
+            "amount": 695.94
+          }
+        ]
+      }
+    ]
+  },
+  "syn-csv-02.csv": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0041",
+        "invoice_date": "2024-04-21",
+        "supplier_name": "Maple Leaf Trading",
+        "customer_name": "Hooli Group",
+        "subtotal": 1522.53,
+        "tax": 0.0,
+        "total": 1522.53,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "amount": 804.3
+          },
+          {
+            "amount": 718.23
+          }
+        ]
+      }
+    ]
+  },
+  "syn-csv-03.csv": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0042",
+        "invoice_date": "2024-07-11",
+        "supplier_name": "Delta Logistics",
+        "customer_name": "Hooli Group",
+        "subtotal": 2810.54,
+        "tax": 281.05,
+        "total": 3091.59,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 780.02
+          },
+          {
+            "amount": 1447.62
+          },
+          {
+            "amount": 582.9
+          }
+        ]
+      }
+    ]
+  },
+  "syn-csv-04.csv": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0043",
+        "invoice_date": "2024-10-16",
+        "supplier_name": "Northwind Traders",
+        "customer_name": "Umbrella Corp",
+        "subtotal": 2351.26,
+        "tax": 0.0,
+        "total": 2351.26,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "amount": 221.76
+          },
+          {
+            "amount": 2129.5
+          }
+        ]
+      }
+    ]
+  },
+  "syn-csv-05.csv": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0044",
+        "invoice_date": "2024-08-10",
+        "supplier_name": "Apex Industrial Ltd",
+        "customer_name": "Hooli Group",
+        "subtotal": 5308.75,
+        "tax": 796.31,
+        "total": 6105.06,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "amount": 67.56
+          },
+          {
+            "amount": 2884.35
+          },
+          {
+            "amount": 439.18
+          },
+          {
+            "amount": 1917.66
+          }
+        ]
+      }
+    ]
+  },
+  "syn-csv-06.csv": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0045",
+        "invoice_date": "2024-08-25",
+        "supplier_name": "Lotus Office Mart",
+        "customer_name": "Wayne Enterprises",
+        "subtotal": 6225.76,
+        "tax": 933.86,
+        "total": 7159.62,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "amount": 2896.18
+          },
+          {
+            "amount": 1378.6
+          },
+          {
+            "amount": 1664.84
+          },
+          {
+            "amount": 286.14
+          }
+        ]
+      }
+    ]
+  },
+  "syn-csv-07.csv": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0046",
+        "invoice_date": "2024-09-21",
+        "supplier_name": "Greenfield Foods",
+        "customer_name": "Globex Inc",
+        "subtotal": 3999.18,
+        "tax": 399.92,
+        "total": 4399.1,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 739.02
+          },
+          {
+            "amount": 2399.58
+          },
+          {
+            "amount": 860.58
+          }
+        ]
+      }
+    ]
+  },
+  "syn-csv-08.csv": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0047",
+        "invoice_date": "2024-10-24",
+        "supplier_name": "Sunrise Stationery",
+        "customer_name": "Stark Retail",
+        "subtotal": 5284.34,
+        "tax": 264.22,
+        "total": 5548.56,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "amount": 2597.76
+          },
+          {
+            "amount": 1814.8
+          },
+          {
+            "amount": 51.06
+          },
+          {
+            "amount": 820.72
+          }
+        ]
+      }
+    ]
+  },
+  "syn-csv-09.csv": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0048",
+        "invoice_date": "2024-10-01",
+        "supplier_name": "Apex Industrial Ltd",
+        "customer_name": "Initech LLC",
+        "subtotal": 3160.24,
+        "tax": 158.01,
+        "total": 3318.25,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 2117.46
+          },
+          {
+            "amount": 783.9
+          },
+          {
+            "amount": 258.88
+          }
+        ]
+      }
+    ]
+  },
+  "syn-csv-10.csv": {
+    "invoices": [
+      {
+        "invoice_number": "SYN-0049",
+        "invoice_date": "2024-01-28",
+        "supplier_name": "Summit Hardware",
+        "customer_name": "Umbrella Corp",
+        "subtotal": 4589.85,
+        "tax": 229.49,
+        "total": 4819.34,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "amount": 2703.69
+          },
+          {
+            "amount": 834.3
+          },
+          {
+            "amount": 588.0
+          },
+          {
+            "amount": 463.86
+          }
+        ]
+      }
+    ]
+  }
+}

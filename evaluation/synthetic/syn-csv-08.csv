@@ -1,0 +1,14 @@
+Invoice Number,SYN-0047
+Invoice Date,2024-10-24
+Supplier,Sunrise Stationery
+Customer,Stark Retail
+Currency,GBP
+
+Description,Qty,Unit Price,Amount
+Toner cartridge,8,324.72,2597.76
+Whiteboard,8,226.85,1814.8
+Keyboard,1,51.06,51.06
+USB cable,4,205.18,820.72
+Subtotal,,,5284.34
+Tax,,,264.22
+Total,,,5548.56

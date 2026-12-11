@@ -1,0 +1,30 @@
+{
+  "documents": 47,
+  "success_rate_pct": 100.0,
+  "failure_rate_pct": 0.0,
+  "needs_review_pct": 100.0,
+  "failed_documents": [],
+  "processing_time_ms": {
+    "avg": 5899,
+    "median": 3868,
+    "p95": 14704
+  },
+  "total_wall_time_s": 279.7,
+  "invoices_expected": 47,
+  "invoice_exact_match_pct": 36.17,
+  "missed_invoices": 0,
+  "extra_invoices": 0,
+  "field_accuracy_pct": {
+    "invoice_number": 57.45,
+    "invoice_date": 87.23,
+    "supplier_name": 74.47,
+    "customer_name": 95.74,
+    "subtotal": 72.34,
+    "tax": 80.85,
+    "total": 85.11,
+    "currency": 82.98
+  },
+  "overall_field_accuracy_pct": 79.52,
+  "line_item_recall_pct": 81.82,
+  "hallucinated_values": 6
+}

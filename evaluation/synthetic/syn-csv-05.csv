@@ -1,0 +1,14 @@
+Invoice Number,SYN-0044
+Invoice Date,2024-08-10
+Supplier,Apex Industrial Ltd
+Customer,Hooli Group
+Currency,GBP
+
+Description,Qty,Unit Price,Amount
+Network switch,6,11.26,67.56
+Laptop stand,7,412.05,2884.35
+Keyboard,2,219.59,439.18
+Packing tape,6,319.61,1917.66
+Subtotal,,,5308.75
+Tax,,,796.31
+Total,,,6105.06

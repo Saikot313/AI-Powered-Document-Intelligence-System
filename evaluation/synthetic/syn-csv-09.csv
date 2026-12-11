@@ -1,0 +1,13 @@
+Invoice Number,SYN-0048
+Invoice Date,2024-10-01
+Supplier,Apex Industrial Ltd
+Customer,Initech LLC
+Currency,EUR
+
+Description,Qty,Unit Price,Amount
+Shipping fee,6,352.91,2117.46
+Keyboard,5,156.78,783.9
+Network switch,4,64.72,258.88
+Subtotal,,,3160.24
+Tax,,,158.01
+Total,,,3318.25

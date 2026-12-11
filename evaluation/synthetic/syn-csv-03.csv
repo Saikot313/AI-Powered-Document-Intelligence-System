@@ -1,0 +1,13 @@
+Invoice Number,SYN-0042
+Invoice Date,2024-07-11
+Supplier,Delta Logistics
+Customer,Hooli Group
+Currency,EUR
+
+Description,Qty,Unit Price,Amount
+Printer paper,2,390.01,780.02
+Monitor,3,482.54,1447.62
+Consulting hour,2,291.45,582.9
+Subtotal,,,2810.54
+Tax,,,281.05
+Total,,,3091.59

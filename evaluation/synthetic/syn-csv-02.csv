@@ -1,0 +1,12 @@
+Invoice Number,SYN-0041
+Invoice Date,2024-04-21
+Supplier,Maple Leaf Trading
+Customer,Hooli Group
+Currency,GBP
+
+Description,Qty,Unit Price,Amount
+USB cable,10,80.43,804.3
+Office chair,3,239.41,718.23
+Subtotal,,,1522.53
+Tax,,,0.0
+Total,,,1522.53

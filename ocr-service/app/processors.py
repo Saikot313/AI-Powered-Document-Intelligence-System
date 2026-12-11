@@ -17,14 +17,36 @@ Image.MAX_IMAGE_PIXELS = 300_000_000
 class ProcessingError(Exception):
     """File is corrupted / unreadable / unsupported -> retrying is pointless."""
 
+def _otsu_threshold(gray_img: Image.Image) -> int:
+    hist = gray_img.histogram()
+    total = sum(hist)
+    sum_total = sum(i * h for i, h in enumerate(hist))
+    sum_b, w_b, max_var, threshold = 0.0, 0, 0.0, 128
+    for i in range(256):
+        w_b += hist[i]
+        if w_b == 0:
+            continue
+        w_f = total - w_b
+        if w_f == 0:
+            break
+        sum_b += i * hist[i]
+        m_b = sum_b / w_b
+        m_f = (sum_total - sum_b) / w_f
+        var_between = w_b * w_f * (m_b - m_f) ** 2
+        if var_between > max_var:
+            max_var = var_between
+            threshold = i
+    return threshold
+
 
 def preprocess(img: Image.Image) -> Image.Image:
     img = ImageOps.exif_transpose(img).convert("L")
-    if min(img.size) < 1200:
-        scale = 1200 / min(img.size)
+    if min(img.size) < 1800:
+        scale = min(1800 / min(img.size), 3.0)
         img = img.resize((int(img.width * scale), int(img.height * scale)), Image.LANCZOS)
-    img = ImageOps.autocontrast(img, cutoff=1)
-    return img.filter(ImageFilter.SHARPEN)
+    img = img.filter(ImageFilter.MedianFilter(size=3))
+    thresh = _otsu_threshold(img)
+    return img.point(lambda p: 255 if p > thresh else 0, mode="1").convert("L")
 
 
 def ocr_image(img: Image.Image):

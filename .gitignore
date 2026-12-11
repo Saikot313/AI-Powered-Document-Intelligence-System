@@ -1,4 +1,3 @@
-# Secrets (API key kokhono GitHub e jawa jabe na)
 .env
 .env.*
 .env.example
@@ -29,3 +28,6 @@ evaluation/report.json
 Thumbs.db
 .vscode/
 .idea/
+
+*-scale-test.pdf
+verify.html

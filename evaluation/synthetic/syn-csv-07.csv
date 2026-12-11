@@ -1,0 +1,13 @@
+Invoice Number,SYN-0046
+Invoice Date,2024-09-21
+Supplier,Greenfield Foods
+Customer,Globex Inc
+Currency,EUR
+
+Description,Qty,Unit Price,Amount
+Office chair,3,246.34,739.02
+Whiteboard,6,399.93,2399.58
+Network switch,6,143.43,860.58
+Subtotal,,,3999.18
+Tax,,,399.92
+Total,,,4399.1

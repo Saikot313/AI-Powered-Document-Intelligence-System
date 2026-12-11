@@ -1,0 +1,14 @@
+Invoice Number,SYN-0045
+Invoice Date,2024-08-25
+Supplier,Lotus Office Mart
+Customer,Wayne Enterprises
+Currency,BDT
+
+Description,Qty,Unit Price,Amount
+Consulting hour,7,413.74,2896.18
+Keyboard,10,137.86,1378.6
+Whiteboard,4,416.21,1664.84
+Shipping fee,2,143.07,286.14
+Subtotal,,,6225.76
+Tax,,,933.86
+Total,,,7159.62
