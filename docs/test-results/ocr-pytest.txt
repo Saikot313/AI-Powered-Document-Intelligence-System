@@ -1,0 +1,16 @@
+﻿============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /srv
+plugins: anyio-4.16.0
+docker : ERROR: file or directory not found: tests
+At line:6 char:1
++ docker compose exec ocr-service python -m pytest tests -v 2>&1 | Out- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR: file or ...ot found: tests:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+collecting ... collected 0 items
+
+============================ no tests ran in 0.01s =============================

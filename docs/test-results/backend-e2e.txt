@@ -1,0 +1,27 @@
+﻿
+> docint-backend@1.0.0 test:e2e
+> jest api.e2e
+
+node.exe : PASS test/api.e2e.spec.ts (6.756 s)
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PASS test/api.e2e.spec.ts (6.756 s):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  API
+    ΓêÜ rejects unsupported file types (77 ms)
+    ΓêÜ fails a corrupted PDF with a clear error (2063 ms)
+    ΓêÜ returns 404 for unknown document and 400 for bad id (8 ms)
+    ΓêÜ returns 400 when search query is missing (3 ms)
+    ΓêÜ requeues failed jobs (21 ms)
+    CSV invoice (needs GEMINI_API_KEY)
+      ΓêÜ processes and extracts structured data (2077 ms)
+      ΓêÜ keyword search finds it (7 ms)
+      ΓêÜ manual correction re-validates (11 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       8 passed, 8 total
+Snapshots:   0 total
+Time:        7.011 s
+Ran all test suites matching /api.e2e/i.

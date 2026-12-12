@@ -1,0 +1,22 @@
+﻿
+> docint-backend@1.0.0 test:unit
+> jest --testPathIgnorePatterns e2e
+
+node.exe : PASS test/validation.spec.ts (6.215 s)
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PASS test/validation.spec.ts (6.215 s):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+PASS test/reconcile.spec.ts (6.233 s)
+PASS test/grounding.spec.ts (6.24 s)
+PASS test/normalize.spec.ts (6.267 s)
+PASS test/rate-limit.spec.ts (7.446 s)
+PASS test/extraction.spec.ts (7.459 s)
+
+Test Suites: 6 passed, 6 total
+Tests:       28 passed, 28 total
+Snapshots:   0 total
+Time:        8.451 s
+Ran all test suites.
