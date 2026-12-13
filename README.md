@@ -279,7 +279,7 @@ python evaluation/scale_test.py scanned               # 20-page scanned PDF
 
 </details>
 
-🎬 **Walkthrough video:** <WALKTHROUGH_VIDEO_LINK>
+🎬 **Walkthrough video:** <https://youtu.be/hQn9CQ50xgk>
 
 ---
 
